@@ -4,26 +4,26 @@
 class Lifetxt < Formula
   desc "Parser, validator, converter, CLI, and optional web UI for life.txt"
   homepage "https://github.com/Eruhitsuji/lifetxt"
-  version "1.0.5.4"
+  version "1.0.5.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Eruhitsuji/lifetxt/releases/download/v1.0.5.4/lifetxt-macos-arm64"
-      sha256 "3b2a4efff03147f9f56cb16b208b4ba0f19e3f8902624352b19537bcf489f6dd"
+      url "https://github.com/Eruhitsuji/lifetxt/releases/download/v1.0.5.5/lifetxt-macos-arm64"
+      sha256 "bec98582fb22543c476ea91a559e963d61ec6c7cf7221c8769a81f7aa09fefd9"
     else
-      url "https://github.com/Eruhitsuji/lifetxt/releases/download/v1.0.5.4/lifetxt-macos-x86_64"
-      sha256 "1d6fbce04cb72bcc608958c9d6f002aa73f8a218001d4444f4bcd329216c862d"
+      url "https://github.com/Eruhitsuji/lifetxt/releases/download/v1.0.5.5/lifetxt-macos-x86_64"
+      sha256 "d2be744aaf3f664bf80948303ddee83317f7ac8033caadaffc56f6a634568abe"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Eruhitsuji/lifetxt/releases/download/v1.0.5.4/lifetxt-linux-arm64"
-      sha256 "f5ea54fcb25a50e5bc317be5bcefce89c9a7290fa46b1aa0be00a6f21d664a0e"
+      url "https://github.com/Eruhitsuji/lifetxt/releases/download/v1.0.5.5/lifetxt-linux-arm64"
+      sha256 "f07b96f3c0f468639552e02ebe15b10dd47eab8e5ceab3de3309a46f45c591a2"
     else
-      url "https://github.com/Eruhitsuji/lifetxt/releases/download/v1.0.5.4/lifetxt-linux-x86_64"
-      sha256 "278553044f84d42bb2309790c8cd5828069b08e0a54d63c6f2c4b450c89d50e4"
+      url "https://github.com/Eruhitsuji/lifetxt/releases/download/v1.0.5.5/lifetxt-linux-x86_64"
+      sha256 "524b80b0df4b50ec4d275ead3cc18ae779e093a9f0d53825604dc4df3fc5fc93"
     end
   end
 
